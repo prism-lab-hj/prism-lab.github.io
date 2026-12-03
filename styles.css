@@ -524,8 +524,14 @@ img {
 }
 
 .photo-donghwan,
-.photo-dongwook {
+.photo-dongwook,
+.photo-geonhee {
   object-position: center 27%;
+}
+
+.photo-claire,
+.photo-chanyoung {
+  object-position: center 0%;
 }
 
 .photo-sangyoon {
